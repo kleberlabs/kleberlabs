@@ -24,7 +24,6 @@ Construindo produtos enxutos que rodam no seu próprio dispositivo — sem rastr
 | :--- | :--- | :--- |
 | 🚀 **[kash](https://github.com/kleberlabs/kash)** | Finanças pessoais, casal e investimentos **local-first** (Linux, Windows, macOS & PWA). Contas, cartões com limite, dívidas, recorrentes com *pular mês*, carteira B3/BTC, DARF/IRPF, backup **AES-256-GCM** e 10 idiomas. | `Next.js` `TypeScript` `Prisma` `SQLite` |
 | 📱 **[kash-android](https://github.com/kleberlabs/kash-android)** | App **Android nativo 100% offline** — **zero permissão de `INTERNET`**, biometria, bloqueio contra prints (`FLAG_SECURE`), widget na tela inicial (Glance), voz offline, backup **AES-256-GCM** e 10 idiomas. | `Kotlin` `Compose` `Room` `Glance` |
-| 📺 **[tv-turbo](https://github.com/kleberlabs/tv-turbo)** | Otimizador autônomo e faxina anti-anúncios (*debloat*) para Smart TV Android & TV Box, liberando memória RAM em minutos. | `Android` `ADB` `Shell` |
 
 ---
 
