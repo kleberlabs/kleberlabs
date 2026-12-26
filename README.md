@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="avatar.jpg" alt="KleberLabs" width="136" style="border-radius: 50%;" />
+
 # Kleber Lorena · KleberLabs
 
 **Software local-first, automação com IA e ferramentas abertas focadas em privacidade.**
